@@ -39,13 +39,13 @@ FP_960 = "602765fb46a8e5c6673b3ff1cead0f9ac78a180f285510eb92e40e36cfbf137a"
 PARAMS = {
     "dip_bps": 10000,
     "step_bps": 20,
-    "tp_bps": 22,
+    "tp_bps": 30,
     "stop_bps": 80,
     "trail_bps": 0,
     "trail_arm_bps": 28,
     "tranche_bps": 1100,
     "max_tranches": 3,
-    "keeper_gap": 2,
+    "keeper_gap": 3,
     "force_mult": 3,
     "keeper_usd": 110,
     "keeper_max": 40,
@@ -683,3 +683,4 @@ def on_batch(state, batch):
 
 
 makefun_bars.run(on_batch, on_hello=on_hello)
+# race-engine v2 (2026-12-02): keeper_gap=3 tp_bps=30 — dev schedule unchanged, causal median +$0.49.
